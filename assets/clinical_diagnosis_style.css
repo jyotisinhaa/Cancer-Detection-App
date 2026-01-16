@@ -1,0 +1,332 @@
+/* ================= GLOBAL STYLES ================= */
+
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(to bottom, #fffacd 40%, #BFEFFF 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* ================= PAGE HEADER ================= */
+
+.page-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.page-header h2 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #37474f;
+    margin-bottom: 8px;
+}
+
+.page-header p {
+    font-size: 15px;
+    color: #666;
+}
+
+
+/* ================= EXPANDER CUSTOMIZATION ================= */
+
+/* Expander container */
+div[data-testid="stExpander"] {
+    background: #F7FBFF;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+}
+
+/* Expander header */
+div[data-testid="stExpander"] summary {
+    padding: 18px 22px !important;
+    font-size: 17px !important;
+    font-weight: 700 !important;
+    color: #37474f !important;
+    background: #fafafa !important;
+    border-radius: 12px !important;
+}
+
+/* Expander content */
+div[data-testid="stExpander"] > div:last-child {
+    padding: 20px 22px !important;
+    background: white !important;
+}
+
+/* ================= HELPER TEXT ================= */
+
+.helper-text {
+    background: #e3f2fd;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    color: #1565c0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-left: 3px solid #2196f3;
+}
+
+.helper-text-red {
+    background: #ffebee;
+    padding: 10px 14px;
+    border-radius: 8px;
+    margin-bottom: 18px;
+    font-size: 15px;
+    color: #c62828;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    border-left: 3px solid #ef5350;
+}
+
+.info-icon {
+    font-size: 16px;
+    color: #2196f3;
+}
+
+.info-icon-red {
+    font-size: 16px;
+    color: #ef5350;
+}
+
+.badge {
+    background: #2196f3;
+    color: white;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    margin-left: auto;
+}
+
+/* ================= INPUT LABELS ================= */
+
+.input-label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.input-label:first-child {
+    margin-top: 0;
+}
+
+/* Color dots */
+.orange-dot::before {
+    content: "●";
+    color: #ff9800;
+    font-size: 12px;
+}
+
+.cyan-dot::before {
+    content: "●";
+    color: #00bcd4;
+    font-size: 12px;
+}
+
+.pink-dot::before {
+    content: "●";
+    color: #e91e63;
+    font-size: 12px;
+}
+
+.blue-dot::before {
+    content: "●";
+    color: #2196f3;
+    font-size: 12px;
+}
+
+/* ================= EXAMPLE TEXT ================= */
+
+.example-text {
+    font-size: 12px;
+    color: #999;
+    font-style: italic;
+    margin-top: 8px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Range text below input boxes */
+.range-text {
+    font-size: 12px;
+    color: #4caf50;
+    font-weight: 600;
+    margin-top: 1px;
+    margin-bottom: 15px;
+}
+
+/* ================= INPUT FIELDS ================= */
+
+input[type="number"] {
+    background: #ffffff !important;
+    border: 1.2px solid #9fb3c8 !important;  /* darker, clinical */
+    border-radius: 8px !important;
+    padding: 10px 14px !important;
+    font-size: 14px !important;
+    color: #263238 !important;
+    transition: all 0.25s ease !important;
+}
+
+input[type="number"]:focus {
+    border-color: #2196f3 !important;
+    box-shadow: 0 0 0 2px rgba(33, 150, 243, 0.1) !important;
+    outline: none !important;
+    background: white !important;
+}
+
+input[type="number"]::placeholder {
+    color: #aaa !important;
+    font-style: italic !important;
+}
+
+/* Remove spinners */
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
+
+/* ================= BUTTONS ================= */
+/* Submit & Analyze button */
+div[data-testid="stButton"] > button,
+button[key="submit_btn"] {
+    background-color: #FFD700 !important;
+    background-image: none !important;
+    color: #000 !important;
+    font-size: 16px !important;
+    font-weight: 700 !important;
+    padding: 12px 30px !important;
+    border-radius: 8px !important;
+    border: none !important;
+    box-shadow: 0 4px 10px rgba(255, 215, 0, 0.4) !important;
+    transition: all 0.3s ease !important;
+}
+
+div[data-testid="stButton"] > button:hover,
+button[key="submit_btn"]:hover {
+    background-color: #FFC107 !important;
+    transform: translateY(-2px) !important;
+    box-shadow: 0 6px 14px rgba(255, 193, 7, 0.5) !important;
+
+/* ================= RESULTS BOX ================= */
+
+.results-box {
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 600px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    border: 1px solid #e8e8e8;
+}
+
+/* ================= DIAGNOSIS RESULT ================= */
+
+.diagnosis-result {
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    animation: resultFadeIn 0.5s ease-out;
+}
+
+.diagnosis-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.diagnosis-title {
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.diagnosis-confidence {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    opacity: 0.9;
+}
+
+.diagnosis-message {
+    font-size: 15px;
+    line-height: 1.6;
+    opacity: 0.85;
+}
+
+/* Malignant */
+.diagnosis-result.malignant {
+    background: linear-gradient(135deg, #ffebee 0%, #ffcdd2 100%);
+    border: 2px solid #ef5350;
+}
+
+.diagnosis-result.malignant .diagnosis-title {
+    color: #c62828;
+}
+
+.diagnosis-result.malignant .diagnosis-confidence {
+    color: #d32f2f;
+}
+
+.diagnosis-result.malignant .diagnosis-message {
+    color: #b71c1c;
+}
+
+/* Benign */
+.diagnosis-result.benign {
+    background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+    border: 2px solid #66bb6a;
+}
+
+.diagnosis-result.benign .diagnosis-title {
+    color: #2e7d32;
+}
+
+.diagnosis-result.benign .diagnosis-confidence {
+    color: #388e3c;
+}
+
+.diagnosis-result.benign .diagnosis-message {
+    color: #1b5e20;
+}
+
+/* ================= ANIMATIONS ================= */
+
+@keyframes resultFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+    .page-header h2 {
+        font-size: 24px;
+    }
+
+    .diagnosis-icon {
+        font-size: 36px;
+    }
+
+    .diagnosis-title {
+        font-size: 22px;
+    }
+}

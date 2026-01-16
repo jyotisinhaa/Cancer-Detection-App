@@ -1,0 +1,147 @@
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(to bottom, #fffacd 40%, #BFEFFF 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Center the subheader if needed */
+h2, h3, h4, h5, h6 {
+    text-align: center;
+}
+
+
+/* ---------------- BUTTON ---------------- */
+
+/* Center wrapper */
+.btn-center {
+    display: flex;
+    justify-content: center;
+    margin-top: 25px;
+}
+
+/* Button style */
+div[data-testid="stButton"] button {
+    background-color: #FFD700 !important;
+    color: #000 !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    padding: 10px 45px !important;
+    border-radius: 6px !important;
+    border: none !important;
+}
+
+div[data-testid="stButton"] button {
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background-color 0.3s ease;
+}
+
+div[data-testid="stButton"] button:hover {
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
+}
+
+div[data-testid="stButton"] button:active {
+    transform: scale(0.96);
+}
+
+/* -------- Risk bar → Warning divider -------- */
+.risk-divider {
+    width: 90%;
+    height: 1px;
+    margin:  12px auto 30px;
+    background-color: #ddd;
+}
+
+
+
+/* Warning Box */
+
+div.stApp .warning-box {
+    width: fit-content !important;
+    max-width: 90%;
+    margin: 1px auto 6px !important;
+    padding: 10px 100px !important;
+
+    border-radius: 8px;
+    background: #fff3cd;
+    border: 1.5px solid #cc8a00;
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+/* ---------- ROUNDED TRIANGLE ICON (SVG) ---------- */
+
+.warning-icon {
+    width: 26px;
+    height: 24px;
+    position: relative;
+    flex-shrink: 0;
+
+    background: no-repeat center / contain url("data:image/svg+xml;utf8,\
+<svg xmlns='http://www.w3.org/2000/svg' width='26' height='24' viewBox='0 0 26 24'>\
+<path d='M13 2 L24 22 H2 Z' fill='%23f1c40f' stroke='%23d4ac0d' stroke-width='1.5' stroke-linejoin='round'/>\
+</svg>");
+}
+
+/* ---------- EXCLAMATION MARK ---------- */
+
+.warning-icon::after {
+    content: "!";
+    position: absolute;
+    top: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    font-size: 13px;
+    font-weight: 800;
+    color: #000;
+}
+
+
+/* ---------- Stage-2 Diagnostic Button ---------- */
+.stage2-btn {
+    display: inline-block;
+    margin-top: 12px;
+
+    background: #e6f2ff;
+    color: #0b3c6d;
+
+    padding: 12px 26px;
+    border-radius: 4px;      /* ⬅ NOT round */
+    text-decoration: none;
+    border: 2px solid #1f4fd8;
+    font-size: 15px;
+    font-weight: 700;
+
+    box-shadow: 0 3px 8px rgba(0,0,0,0.18);
+    transition:
+        transform 0.15s ease,
+        box-shadow 0.15s ease,
+        background-color 0.2s ease;
+}
+
+/* Hover */
+.stage2-btn:hover {
+    background: #d6eaff;
+    transform: translateY(-1px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.25);
+}
+
+/* Active */
+.stage2-btn:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+
+

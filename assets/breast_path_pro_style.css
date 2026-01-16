@@ -1,0 +1,112 @@
+/* App Background */
+[data-testid="stAppViewContainer"] {
+    background: linear-gradient(to bottom, #fffacd 40%, #BFEFFF 100%);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Hide the main "app" link in sidebar */
+[data-testid="stSidebarNav"] ul li:first-child {
+    display: none;
+}
+
+/* Title */
+.main-title {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    color: #207bd6;
+    margin-top: 30px;
+}
+/* Paragraph */
+.subtitle-text {
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;              /* bold */
+    color:#d65a20;            /* dark professional blue */
+    max-width: 750px;
+    margin: 10px auto 30px auto;
+    line-height: 1.6;
+}
+
+.highlight-text {
+    display: block;
+    margin-top: 6px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #20a9d6;               /* accent color (medical red) */
+}
+
+
+/* CTA Container */
+.cta-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-top: 80px;
+    flex-wrap: wrap;
+}
+
+/* Oval CTA Card */
+.cta-card {
+    width: 280px;
+    height: 180px;
+    background: #ffffffcc;
+    border-radius: 140px; /* full oval */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
+
+.cta-card:hover {
+    transform: scale(1.08);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+/* Image inside card */
+.cta-card img {
+    width: 90px;
+    height: auto;
+    margin-bottom: 10px;
+}
+
+/* CTA Text */
+.cta-text {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+}
+.cta-text.learn {
+    color: #e74c3c;
+}
+.cta-text.risk {
+    color: #1f4fd8;
+}
+
+/* Bottom Image */
+.bottom-image-container {
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+.bottom-image {
+    max-width: 85%;
+    height: auto;
+    border-radius: 3% 3% 3% 3%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    object-fit: cover;
+}
+
+
